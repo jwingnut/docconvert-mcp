@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/jwingnut-docconvert-mcp-badge.png)](https://mseep.ai/app/jwingnut-docconvert-mcp)
+
 # DocConvert MCP Server
 
 FastMCP server for universal document format conversion. Convert PDFs, Word docs, HTML, Markdown, LaTeX, and more to any output format.
